@@ -1,16 +1,118 @@
 {
-  "edition": "dimanche 29 novembre 2026, 17h07",
-  "lastUpdated": "29/11/2026 à 17:07 (heure de Paris)",
+  "edition": "jeudi 3 décembre 2026, 09h51",
+  "lastUpdated": "03/12/2026 à 09:51 (heure de Paris)",
   "nextUpdate": "09h00 et 17h00 (heure de Paris)",
   "articles": [
     {
-      "id": "rss-1",
+      "id": "rss-2",
+      "date": "02 Dec 2026",
+      "dateSort": "2026-12-02",
+      "relevance": 4,
+      "theme": "Club/Polémique",
+      "title": "Handball. Le HBC Nantes connaît ses potentiels adversaires en Coupe d’Europe, il sera fixé dimanche sur son sort - Ouest-France",
+      "summary": "Handball. Le HBC Nantes connaît ses potentiels adversaires en Coupe d’Europe, il sera fixé dimanche sur son sort Ouest-France",
+      "sources": [
+        {
+          "name": "Ouest-France",
+          "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPNXc5Mm5MZy1PX09FdzlDa2RWMXFQell4ejRQdkcyZF9udnBDdF9jeWxMQXZUMzd2TFJiUE9tR1F0dDF6bWNhZWp5RnhCd0tFSHVveHpGNm9tOUxkY1pvUEg2eEhKWWFfaGRpY3QyRFV2VExENEZvakJ6ODRkRXFYV0hBSkQ4S3FwOVh2VUxhWVdIQ3dnQUZ1VzdpemJtSVo3eWRpeUhybzZSd1pKZ3lNSERYV09tRkhKSUN1LUxlMUFxVG9hcDRUNGlxbFdSQUpZSWRBaE5UNklqU0diVU9NWFpPLUpnQzBlRUZOM3RnTGZnVnhxaEwwR2VneTJ5bGNUWlNLdnlhbDd4Ml9MNkhrNmJHa3M5aDNmMFppdWh2enNNMzdyY200?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-8",
+      "date": "02 Dec 2026",
+      "dateSort": "2026-12-02",
+      "relevance": 4,
+      "theme": "Club/Polémique",
+      "title": "Jordy Patureau – Gagnant de 2 places pour le match de handball du HLHB face au HBC Nantes ! - Jaimeradio",
+      "summary": "Jordy Patureau – Gagnant de 2 places pour le match de handball du HLHB face au HBC Nantes ! Jaimeradio",
+      "sources": [
+        {
+          "name": "Jaimeradio",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUG9BYmpCODR4UkZCVm4wMGplbjhmQzQwVFRHN1lLNi04ak05akd6THVibmlJdFJKWW5tLUwyOE9rNHl4Y0hEU1pEWkk4d0d2d0RpTlV6ckJYYlhQbGU2b21OVUhzeGJEWUR5NExDd09EcnpmNVY4S1VLZm05VDVZenliYl8xTW9HZnh3RDdxSFlCeWs?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-4",
+      "date": "01 Dec 2026",
+      "dateSort": "2026-12-01",
+      "relevance": 4,
+      "theme": "Club/Polémique",
+      "title": "Un maillot en hommage à nos bénévoles pour la Saga XXL 2026 - HBCNantes",
+      "summary": "Un maillot en hommage à nos bénévoles pour la Saga XXL 2026 HBCNantes",
+      "sources": [
+        {
+          "name": "HBCNantes",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQk90N1hkUWxtZ3VvamJMdTZWSm4tWEZSa1hteVNULWNWVlhSSE1MWS1PQ2JRd202MjdEM3JoQUExNzRCQnBkdG82YUE5aEpOdUEzUTlHdDBUX2E3blhiYmFrV2xsZlp4SVRaN0gxWE05SkUxRlk3eWZXSTNOZkR2RXFDUDNkcDgxRGM0YXBiNGtlSzhZTVBXRg?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-3",
+      "date": "30 Nov 2026",
+      "dateSort": "2026-11-30",
+      "relevance": 4,
+      "theme": "Club/Polémique",
+      "title": "Ouverture Billetterie : Play-Offs d'European League - HBCNantes",
+      "summary": "Ouverture Billetterie : Play-Offs d'European League HBCNantes",
+      "sources": [
+        {
+          "name": "HBCNantes",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnFPWndKNGJpck9IT051VXJ6aFVpQmpyQjRjZF92c0R4RDlDNzk3bDN3ZEgzakE1bjdLdWVEdUQtTUxIRGdHdmJuU1duSExWREtuejhJeWlYU3gwR3NwNGxEemVWMWMyZjUzdFF2SVFERWhYeXdZcWg5am9kZnc3UFlDOVNRMWc?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-28",
+      "date": "29 Nov 2026",
+      "dateSort": "2026-11-29",
+      "relevance": 4,
+      "theme": "Club/Polémique",
+      "title": "Handball. Le HBC Nantes était comme chez lui à Nîmes - maville.com",
+      "summary": "Handball. Le HBC Nantes était comme chez lui à Nîmes maville.com",
+      "sources": [
+        {
+          "name": "maville.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRG1TdGtxREM3ZWQ0VHBBSk9seTNsb1JSaVV3NDRJbEVVX2JTUThGTmlDUEFGTmR2M29NSWlVSHNvV3AtM1h4a3UtQ1FPeTdjRTd6eUpHR0dqTmZ0blN2OG9xa28wRkRIQk1tcXpBSlRGYlJGYmZ3ODBNZWxXNjY3WHVTQmRRX2hiMEhTMU51X3ZVMVRtT251dnpkLUFWcGJoWWx3UWktWTc5OW5HTnNBRw?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-7",
       "date": "28 Nov 2026",
       "dateSort": "2026-11-28",
-      "relevance": 5,
+      "relevance": 4,
+      "theme": "Club/Polémique",
+      "title": "Handball. Le HBC Nantes se déplace à Nîmes pour un sommet : Noam Leopold contre Guéric Vincent, un duel à tir d’aile - Ouest-France",
+      "summary": "Handball. Le HBC Nantes se déplace à Nîmes pour un sommet : Noam Leopold contre Guéric Vincent, un duel à tir d’aile Ouest-France",
+      "sources": [
+        {
+          "name": "Ouest-France",
+          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPUEphdHhmV3dfSUpFUHpGQVdvVEE2blRMUzVDUkxKcGdRRFVldGhWVUtLelZXMUZucUpjSlF5cmpQbldiWE1EaEo2alJaV3lIeVpITDRaWTBPZ3pIRHVsanJibG9FM05YLWZIYkNtNGstM05ndUFtWU5GSWdvYnZjRDBGZnZJM0MxMDhBLXZWUkloaGpmVmNuaUpWcjJlaTEyQWZyYUluV2RqcEQ2aEM4NXZBS3d3eE1hNXpqS1JfcDFhSnVRZWgxWWdGSi1rSE0xSS1mNk9ZbXpwMEdsQXFNZXBocEtHUENUeHhLbW9MWWk4SUFraTJFZU5ldjBSNnNEaUIyY3dXSlc3SHhBSG9qU3ZuUlEzYVZ5eVE5dkt4LXl3S2FZR1h2YzBB?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-15",
+      "date": "28 Nov 2026",
+      "dateSort": "2026-11-28",
+      "relevance": 4,
       "theme": "Résultats",
       "title": "Résumé vidéo - StarLigue : Le HBC Nantes recolle au PSG après sa large victoire à Nîmes - beIN SPORTS",
-      "summary": "Résumé vidéo - StarLigue : Le HBC Nantes recolle au PSG après sa large victoire à Nîmes beIN SPORTS Handball. Le HBC Nantes était comme chez lui à Nîmes maville.com Handball. « C’est une belle victoire » : le HBC Nantes a fait respecter son statut sur le parquet de Nîmes Ouest-France STL (J12) | L'USAM ne parvient pas à piéger le H, Tremblay maîtrise Toulouse HandNews Nantes assomme Nîmes et rejoint provisoirement le PSG en tête de la Daikin StarLigue L'Équipe StarLigue: Le grand huit pour Nantes Sports.fr Handball. Le HBC Nantes se déplace à Nîmes pour un sommet : Noam Leopold contre Guéric Vincent, un duel à tir d’aile Ouest-France Starligue. ﻿« C’est plutôt cohérent » : Romain Lagarde satisfait après la victoire du HBC Nantes sur le parquet de Nîmes Ouest-France Loire Atlantique - Handball. Le HBC Nantes se déplace à Nîmes pour un sommet : Noam Leopold contre Guéric Vincent, un duel à tir d’aile maville.com",
+      "summary": "Résumé vidéo - StarLigue : Le HBC Nantes recolle au PSG après sa large victoire à Nîmes beIN SPORTS",
       "sources": [
         {
           "name": "beIN SPORTS",
@@ -21,27 +123,44 @@
       "confirmationType": "reported"
     },
     {
-      "id": "rss-10",
-      "date": "29 Nov 2026",
+      "id": "rss-16",
+      "date": "28 Nov 2026",
       "dateSort": "2026-11-28",
-      "relevance": 5,
+      "relevance": 4,
       "theme": "Résultats",
-      "title": "Tous Titres - Handball. « C’est une belle victoire » : le HBC Nantes a fait respecter son statut sur le parquet de Nîmes - maville.com",
-      "summary": "Tous Titres - Handball. « C’est une belle victoire » : le HBC Nantes a fait respecter son statut sur le parquet de Nîmes maville.com",
+      "title": "Starligue. ﻿« C’est plutôt cohérent » : Romain Lagarde satisfait après la victoire du HBC Nantes sur le parquet de Nîmes - Ouest-France",
+      "summary": "Starligue. ﻿« C’est plutôt cohérent » : Romain Lagarde satisfait après la victoire du HBC Nantes sur le parquet de Nîmes Ouest-France",
       "sources": [
         {
-          "name": "maville.com",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQMGtSSnBvRHhYZk8xZ3J5RExTTEJWRjQ0Unp2Q0ZsWm82Vmp2WTZ0N2wtRDJCbXV0SS1GSkdoT184Um9kVlQ3MHlqNFk0QXNjNDNWVU55Q0E3Y0RjUlFKZkV1ZXllREs5eGxETEpaWHNNNUU3WWpuNkRRLW53NGg0TGxDWXpjSlFFTkdnVFlLVWVkaG54cEpuTkZCUE5BR040aUtfOFJhU0hXZXZFdFJ6X0hrOG1yRXRzYl9Lc2wzR20wLVN0aEF0WWlPeU5JeFc0WFZQMkgxaXhFcEUwRmE1NEtJUmNPS19iSHBYZkRqa19EQjZYRTVCMGRDMTROSGs?oc=5"
+          "name": "Ouest-France",
+          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOQ0diTzJZWjg1Uk50LW13SGk4N2NmVVVPYTlQUGZPbV9yUmE3Rm1iZGRVWnNzRmUyRzZPcjhWTGJtMlRVSnBDN25ydjZfelB6aGdOYXlCYmFhVkVHNDl1NUZLZWtackJBTzRMaFB4Sk40bEtlWXdrckFzWHdYVTNRR1dZSF81cjN5UjNGemN5V191MnhURTlSQ21IRVFzUVJSamtCSmpWZ3hWWkpBZFRpVDRWdGdBbHh5UGZlYkI5cW1zSURjM3JHOE1sQW5TWFVOd0FFakIyd3FPeTlqWlJCNjJiSFVCMlZxVGNwUjgweVg4Tkh3Ql9qbEh6ZVRuYm9JNVBBQ21JTXhMblZBbnpiSDdRNTloX3hUTG5MZ3N4Zjl5d2ZwVVp2Mg?oc=5"
         }
       ],
       "confirmation": "Article du flux RSS",
       "confirmationType": "reported"
     },
     {
-      "id": "rss-17",
+      "id": "rss-31",
       "date": "28 Nov 2026",
       "dateSort": "2026-11-28",
-      "relevance": 5,
+      "relevance": 4,
+      "theme": "Club/Polémique",
+      "title": "Loire Atlantique - Handball. Le HBC Nantes se déplace à Nîmes pour un sommet : Noam Leopold contre Guéric Vincent, un duel à tir d’aile - maville.com",
+      "summary": "Loire Atlantique - Handball. Le HBC Nantes se déplace à Nîmes pour un sommet : Noam Leopold contre Guéric Vincent, un duel à tir d’aile maville.com",
+      "sources": [
+        {
+          "name": "maville.com",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPT0FuVk1qTlpNb0NtR09VSHNRaXdxcEFrcHNaMVVHWi1MYVhvVVZVR1VvWEVLVGluZW1nXzEzT0l0VFBzeHVtbkg5ZUdXZ2ltX0FzRUt3d3FDYzIycWtZbFQ2SU1JOXJ5V0dKaE5mckRPMXB0b1FRUU9ISXFoRlJpMERxOW50OVFfNlp4LXpOc19LTFBfeGk3d3hFWkVzcG5rYVVuZTc0eGdDTjJtM3FibTl1MHN2ZFpVZjdTNGYzbUhUek1KUlE2a3plSHo4Q0xuUHUzNzMybDVraVBjcEN6TUZmV1RrX0ZtRlFMd0dkTzVLZnIxRTFzbFhBV0ZaUFM3ZjA3Z3hDNUNqZDk0OXZ0NE51elpVdzRm?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-40",
+      "date": "28 Nov 2026",
+      "dateSort": "2026-11-28",
+      "relevance": 4,
       "theme": "Résultats",
       "title": "Starligue. « C’est plutôt cohérent » : Romain Lagarde satisfait après la victoire du HBC Nantes sur le parquet de Nîmes - maville.com",
       "summary": "Starligue. « C’est plutôt cohérent » : Romain Lagarde satisfait après la victoire du HBC Nantes sur le parquet de Nîmes maville.com",
@@ -55,119 +174,17 @@
       "confirmationType": "reported"
     },
     {
-      "id": "rss-3",
-      "date": "29 Nov 2026",
-      "dateSort": "2026-11-29",
-      "relevance": 4,
-      "theme": "Club/Polémique",
-      "title": "Handball : le HBC Nantes gagne 35–30 à Nîmes après avoir creusé l’écart au retour des vestiaires - infos-media-nantes.fr",
-      "summary": "Handball : le HBC Nantes gagne 35–30 à Nîmes après avoir creusé l’écart au retour des vestiaires infos-media-nantes.fr",
-      "sources": [
-        {
-          "name": "infos-media-nantes.fr",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQazhSM29lM1NXVG5neEVVSmlIV000bXdMMldxNi1ieHgwZl9kbFpxbXV4MEl1T24zWXF0aDdIblRnSlI4Z0pWNUNuakFadGpBdjROY09IQnZwbWllTklUVmZ1RVYyTU5uTWVhcTJ4R0hqTFRrM09SVnNxS0NJWVBqM0tJbko2SUZEWlBBNnd3?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-4",
-      "date": "29 Nov 2026",
-      "dateSort": "2026-11-29",
-      "relevance": 4,
-      "theme": "Club/Polémique",
-      "title": "Handball. Le HBC Nantes était comme chez lui à Nîmes - maville.com",
-      "summary": "Handball. Le HBC Nantes était comme chez lui à Nîmes maville.com",
-      "sources": [
-        {
-          "name": "maville.com",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN2NiZUhCZHZSWWhJLVVHTVFaWkZLcG8yWjZReHhUcUZXdW5WNC05V2lrb29heWtIYUtIc0V1WXl6REZrU1BzNGVGMUJwQ2VLTUF4Y05XM1Q2UEUxYWppSlFFSmJMSTFmTVB0QXlqeEFzUVlIdlAxQzBrb05RQ2FlanZzYWdIQ2I2blVodjhSMkNLMFdWQ2lWSkR2M3MzU3J6eWVKOHNGZzduWFNJYXdZbnkwcw?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-6",
-      "date": "29 Nov 2026",
-      "dateSort": "2026-11-29",
-      "relevance": 4,
-      "theme": "Club/Polémique",
-      "title": "À Nantes, le fonds du HBC cherche des projets solidaires pour 2027 - infos-media-nantes.fr",
-      "summary": "À Nantes, le fonds du HBC cherche des projets solidaires pour 2027 infos-media-nantes.fr",
-      "sources": [
-        {
-          "name": "infos-media-nantes.fr",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQXzlzcXZYNS1mWEhkQ0dpMkxhb0doaFNIODNBZ0dJd0VHTUNLZ0dPdDNacUt1djBDa0pxaFVvWG1wNHFhTWtCMGExQ0hQZWlSWGtjLUY3b2Y1QU1yOEg5d194LTdFcmpHUGdqNko0MkJ1WDhMcjR0TTkyYkNLcGVuSmR3OA?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-2",
-      "date": "28 Nov 2026",
-      "dateSort": "2026-11-28",
-      "relevance": 4,
-      "theme": "Club/Polémique",
-      "title": "Résumé Nîmes - HBC Nantes (30-35) - HBCNantes",
-      "summary": "Résumé Nîmes - HBC Nantes (30-35) HBCNantes",
-      "sources": [
-        {
-          "name": "HBCNantes",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rX2wwaXRLLTNCQ1JsX0RsbXk1Y0ppbnhQOGxGaUNfVkFwemtGWXFsVGZ6UTdiZXdiZGhQVEdLT0JoSUdoVUVGdWszMUFTck1tSTU5aEVJMVRtYVlyQTRxZWFHd3BwenpNREhz?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-5",
-      "date": "28 Nov 2026",
-      "dateSort": "2026-11-28",
-      "relevance": 4,
-      "theme": "Club/Polémique",
-      "title": "Le \"H\" maitrise son sujet à Nîmes (30-35) - HBCNantes",
-      "summary": "Le \"H\" maitrise son sujet à Nîmes (30-35) HBCNantes",
-      "sources": [
-        {
-          "name": "HBCNantes",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9BS1JFTkJyaTdBZHhmd1gtSTN6TkpaRTFqR1N0TmRqQTRMTy1jNW5qTnJnNnRSc3R0Y0VnTkhFcDBrQTVaclRYMHNxOXp0N2NvajBUZ1MxaFl0cHNJY2wtcGZPQnEwNDlELUZlQ2NlOFhMMEFiRlVvaFpLQQ?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-13",
-      "date": "28 Nov 2026",
-      "dateSort": "2026-11-28",
-      "relevance": 4,
-      "theme": "Club/Polémique",
-      "title": "Loire Atlantique - Handball. Le HBC Nantes se déplace à Nîmes pour un sommet : Noam Leopold contre Guéric Vincent, un duel à tir d’aile - maville.com",
-      "summary": "Loire Atlantique - Handball. Le HBC Nantes se déplace à Nîmes pour un sommet : Noam Leopold contre Guéric Vincent, un duel à tir d’aile maville.com",
-      "sources": [
-        {
-          "name": "maville.com",
-          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNMUFOX3RzUE9Yekc3VFBCR1RPSjA4RVBVNUwxNnBPamNsc0FKVGx1eDI3YXpuc01QbllXRXJWbzFLc1ZnM1o3ZkVoNWVFanh0My1zaTRsa2ZCWEcwd3Z5bkJNUjJibTBKcmxGYnV3allpYVdndWN5S0VQVkRzdXJKWnVVMENmQW14WjdIQVg1eTVpNThZNXpRUGxVODVsMG53R2JFcUczMUctSHRxYU5nV1BsVFl0dEVCbTZwdmNCLS1NaHdONmRnQ1dqU3dKcnliRlpKRlVtbk5vTFpHaGd4Y1JtajBkTXJLWmJGa2cwd2t3Unh1NjM5Qkp4Q1BGMzJOSW5helIyXzlXLXJQbG8tZ21HVWlUQWx4R05v?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-8",
+      "id": "rss-1",
       "date": "27 Nov 2026",
       "dateSort": "2026-11-27",
       "relevance": 4,
-      "theme": "Club/Polémique",
-      "title": "Grégory Cojean : \"Sortir un gros match et jouer notre partition\" - HBCNantes",
-      "summary": "Grégory Cojean : \"Sortir un gros match et jouer notre partition\" HBCNantes",
+      "theme": "Calendrier",
+      "title": "Participez au Calendrier de l'Avent du \"H\" et remportez des cadeaux ! - HBCNantes",
+      "summary": "Participez au Calendrier de l'Avent du \"H\" et remportez des cadeaux ! HBCNantes",
       "sources": [
         {
           "name": "HBCNantes",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVDZxYlNScEFaT3Vyb1NJSlJhNjJtQTRFT0l2eWNuMDBWUW1GSUJwLXVmTkhxRTZKeXkwb3EzNWZWU1JLYUpHQjlhMUJxSlBXVTh4R1lKVkxtUGVTN3hUWi1fZmVoVEY3ZmhDck05NzlNS3ZxLTJDbVF4dlB4VWtFMnh1YzF5Mnh0dGtDc1lYbmpnN0xZTndVSE53?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaXJlT3Z4bDQzWmxvd2xLZ2RpNkFOV25nbUVsWTV5QzZsVWJucUpPa2h1QWltb1dFUVlEenItUWo3dTZlZG5VYzFOSVpqNXp6MFBPRllnUWVJQl9oQno4VnM1VnlnQ3VWWG5yWUI5QmIyRGRNR09QYW1YMVFzUF8xa3dlM01IYzNGYXVRWmViM291SXhIVVpVYm5VQ1JOdHM?oc=5"
         }
       ],
       "confirmation": "Article du flux RSS",
@@ -175,23 +192,6 @@
     },
     {
       "id": "rss-9",
-      "date": "27 Nov 2026",
-      "dateSort": "2026-11-27",
-      "relevance": 4,
-      "theme": "Club/Polémique",
-      "title": "Handball. Le HBC Nantes au Parnasse sans sa doublette slovène Gaber - Ovnicek pour défier Nîmes, mais avec Wenkegheu - Ouest-France",
-      "summary": "Handball. Le HBC Nantes au Parnasse sans sa doublette slovène Gaber - Ovnicek pour défier Nîmes, mais avec Wenkegheu Ouest-France",
-      "sources": [
-        {
-          "name": "Ouest-France",
-          "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQdWF3RVBVemt0V3pReF9RVmJTbDlQOHppWTA4Y3ZBS0tjbGpCUDA0VlNBYUxDaUl5ZTJvbjBYbWxITFRWRHVnamh6dHhVMHlzMTZodFJiRWhXNTdkV0FvVmVNZ2dSbFV1NURPLVgtd0lyQkJTVjVjOFltRmc1c1RSVDVCNHVyRkhoUm9jVEpnWExkc2UzeUE4UVFpV0k5ZFhXbEFvcXpMMmJSeDg0V1lIakpfZG83MUdDZVR6WDl6aFhjbEM2SmVTa215Vy0xT2NiSHRIMUJ6WGxIdldEcjFqSnpfTmd2RERVNy1aYm16R0lDTUdIalpVOHFCS3VJNGxrSDI3OWVLTS1nczlncllNWlhtdUNYUkV6dk9qT1V2ZW1ZZFNtc0tOczRoYw?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-11",
       "date": "27 Nov 2026",
       "dateSort": "2026-11-27",
       "relevance": 4,
@@ -208,296 +208,24 @@
       "confirmationType": "reported"
     },
     {
-      "id": "rss-29",
-      "date": "27 Nov 2026",
-      "dateSort": "2026-11-27",
-      "relevance": 4,
-      "theme": "Club/Polémique",
-      "title": "Handball. Le HBC Nantes au Parnasse sans sa doublette slovène Gaber - Ovnicek pour défier Nîmes, mais avec Wenkegheu - maville.com",
-      "summary": "Handball. Le HBC Nantes au Parnasse sans sa doublette slovène Gaber - Ovnicek pour défier Nîmes, mais avec Wenkegheu maville.com",
-      "sources": [
-        {
-          "name": "maville.com",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPdWwzWWFUWE5DM015clE3U0F4UXBTci13aXY0aVpfd3hiMWV1bjBULXUyS0IwZ0RwMm1fZHZoR0FaUl9qTFc3b0piRlp6eW5WZEVhcWZKOTE1R1g3Z0thTUtJUlp4LTZrMmo3MjVoanBiZEE0MkZQcEpTdThXZkFwUzB0ZlM5T2NPdWhUWTk0OVExNkg3elNnOHVXVkxkWHY5d090ZGRMRTRxcE01OF9pVlZlQ3VSUGczWjJjeGt2YXJFRjFwNWx3QU1yQUZvRFRCUWVIM3l5clZWVnZJbS02V3U5R01mRDA5dTc3dkhpQkpvcjhfbkluaDlnRmxHdGJIVW1peFVn?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-7",
-      "date": "26 Nov 2026",
-      "dateSort": "2026-11-26",
-      "relevance": 4,
-      "theme": "Club/Polémique",
-      "title": "Nike, équipementier officiel du HBC Nantes jusqu’en 2030 - HBCNantes",
-      "summary": "Nike, équipementier officiel du HBC Nantes jusqu’en 2030 HBCNantes",
-      "sources": [
-        {
-          "name": "HBCNantes",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeVd6VGxBcWc3cGg4MG1UU2pReElneUN1M3JfYVlzN1k1eWk2cDduT2RUUDFkV0M4SF9heUlmNHIxZWstR0R4TEJ3aHc5dzFfZFBCSDFTVmVQVzIzX0ZUZ1JBM2I1XzZNNDF4cDFQY1djSU9ObTVPdFVKUG5zclpwcXZLSWFLSWYxM0poOURhRTIyUQ?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-22",
-      "date": "25 Nov 2026",
-      "dateSort": "2026-11-25",
-      "relevance": 4,
-      "theme": "Club/Polémique",
-      "title": "Saison 2026/2027 du HBC Nantes à Nantes 2027 | billetterie - jds.fr",
-      "summary": "Saison 2026/2027 du HBC Nantes à Nantes 2027 | billetterie jds.fr",
-      "sources": [
-        {
-          "name": "jds.fr",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb3l4azFPa29vdlhqZENBWkJIQVJ5a2FXZkwtcWxHbjZTd2gtYVJralJyV1JzZ1hjVmhLRGhDTGphZUVVYWh0WkU0Nnh2MmhoOVhuTEozM25zVFowc0EyZjdLZ2JiNkZFZ28xTTJ2bjVneUJiX1RWcUg2QkljblNydzMzaw?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-18",
-      "date": "24 Nov 2026",
-      "dateSort": "2026-11-24",
-      "relevance": 4,
-      "theme": "Club/Polémique",
-      "title": "HBC Nantes : PSG et Limoges au Neodif XXL, le guide de la Saga XXL 2026 - https://infos-media-nantes.fr/",
-      "summary": "HBC Nantes : PSG et Limoges au Neodif XXL, le guide de la Saga XXL 2026 https://infos-media-nantes.fr/",
-      "sources": [
-        {
-          "name": "https://infos-media-nantes.fr/",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIVV9pcnYzNDZKSkZKMFJ0aHduTi1lWTBUWmZqSkQxUW9Ka2JENUc1Tkl2TTdEVUczUkNMYk1xc3hnUHpNQ3RmSUljQ3J3cVk?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-52",
-      "date": "21 Nov 2026",
-      "dateSort": "2026-11-21",
-      "relevance": 3,
-      "theme": "Club/Polémique",
-      "title": "HBC Nantes : Sans la Champions League mais pas sans opportunités de briller - Journal Nantes Sport",
-      "summary": "HBC Nantes : Sans la Champions League mais pas sans opportunités de briller Journal Nantes Sport",
-      "sources": [
-        {
-          "name": "Journal Nantes Sport",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUWxEUENSano0a0lOWEhhbU54Wkxfb0hFWHl6X2V1Y3g4cXdwcEdhbkxvQWVSX2Jzd2x4UnprRlY1YzJDd1RIdm9lQWpFWVpIbVZaNllGcXlDczF3a0JfZGxRUlBFMlRLWEFwZEl2bk92ekhLTldYeHZkOUtLSDZiN1EtQUtDME5QUTgzWWVaNTJjaUhuYjRKbjhzV1M?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-70",
-      "date": "21 Nov 2026",
-      "dateSort": "2026-11-21",
-      "relevance": 3,
-      "theme": "Club/Polémique",
-      "title": "Le HBC Nantes confirme sa bonne forme actuelle contre le Sélestat Alsace Handball (34-22) - Tribune Nantaise",
-      "summary": "Le HBC Nantes confirme sa bonne forme actuelle contre le Sélestat Alsace Handball (34-22) Tribune Nantaise",
-      "sources": [
-        {
-          "name": "Tribune Nantaise",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRi1yZEVhMmotb205a2xva1dWYXplV2JNaDFjak5UMWwtNkJLeWVmcmxERHpoN3hvVmJqSTgyOEhEQS1PS2hfd2hKLVNsdmtnRV9sdTdvejJ6eXRRZ0w4b3RzWHRESzNwTU5BX1NBRjlpUkJHOE4wcGw5M1RSM2sxQTEtMU1pR1doTWlaMU05dU9OMzRjaTBqY2VkRFhzdnY2NmxHZklIckR6QzZDMWlGWkQwdHdpWEdvQUl3Z3VaM01KeGZQMzd0VUxR?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-55",
-      "date": "20 Nov 2026",
-      "dateSort": "2026-11-20",
-      "relevance": 3,
-      "theme": "Club/Polémique",
-      "title": "HBC Nantes : Romain Mathias, international tricolore, rejoint le H pour 2027 - Journal Nantes Sport",
-      "summary": "HBC Nantes : Romain Mathias, international tricolore, rejoint le H pour 2027 Journal Nantes Sport",
-      "sources": [
-        {
-          "name": "Journal Nantes Sport",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUTlFdzU4MUJZbkVLT0ZHN3c5ZlVBald0ZWZhaE1ZZVphd2ZJMHNXY1VtYkEzaE1xVVZSbTdzTUFESWFueTh2SVZ6SWJaVUwzdldrMDN5NUNiQ1FxdnJnY3dvMzd6djNNYktVSUVsS09MaXFtODRNU3Z4SDhrZnZ2bUllSXZicldaeERvR0ExZUhXTnptcUVuMEROSQ?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-73",
-      "date": "20 Nov 2026",
-      "dateSort": "2026-11-20",
-      "relevance": 3,
-      "theme": "Club/Polémique",
-      "title": "HBC Nantes : Romain Mathias rejoindra le club à l’été 2027 jusqu’en 2030 - https://infos-media-nantes.fr/",
-      "summary": "HBC Nantes : Romain Mathias rejoindra le club à l’été 2027 jusqu’en 2030 https://infos-media-nantes.fr/",
-      "sources": [
-        {
-          "name": "https://infos-media-nantes.fr/",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8yTGZlVWNkUEhoVkxUSW0yQVEwUWdGczkyeXpRZWJJN0hBM0U5Uk9IZ2VFYmRnYW1jYk1NMWNHQVJiUm56MWpiallEYl9KT0k?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-53",
+      "id": "rss-5",
       "date": "19 Nov 2026",
       "dateSort": "2026-11-19",
       "relevance": 3,
-      "theme": "Coupes",
-      "title": "HBC Nantes : Dans le rétro : Le H et l’EHF Cup, destinations finales - Journal Nantes Sport",
-      "summary": "HBC Nantes : Dans le rétro : Le H et l’EHF Cup, destinations finales Journal Nantes Sport",
-      "sources": [
-        {
-          "name": "Journal Nantes Sport",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOTEyWFJhampmSlVSZHBnUWMxd2dGOWZXTXdPMVVHaHMxMTVCTE9Dc1ZoUVlFZlRELWlidUNPRFFud3NtZjNNZV9rMGxQU3A2c2dMZ3hDR0xiZTFKUVhsNEY3cHNRMWJaTDRvZkQ0UWREd1FlcnpYQW9mTXVlWjlORU8wYWdqemRxeGNzdnhB?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-26",
-      "date": "15 Nov 2026",
-      "dateSort": "2026-11-15",
-      "relevance": 3,
       "theme": "Club/Polémique",
-      "title": "Handball. HBC Nantes : Cinq semaines pour gagner, mais surtout se préparer - Ouest-France",
-      "summary": "Handball. HBC Nantes : Cinq semaines pour gagner, mais surtout se préparer Ouest-France",
+      "title": "Romain Mathias au HBC Nantes jusqu'en 2030 - HBCNantes",
+      "summary": "Romain Mathias au HBC Nantes jusqu'en 2030 HBCNantes",
       "sources": [
         {
-          "name": "Ouest-France",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOa0ZCQmdvSGxXZnZ6SFRUN0NnblhKbFVoVEZsQU9DTld4b1k2OFo0a3RNR1JDODNEWEl4SXJzTDl1Rkh5UXhaaXNiREhrbWY1MURwVW1McHBLaEVacVNsM01yQ1ljWGhaQnNlNV9aLUJ2Y1JqRWpNUWs3ZlJWM2QwMU5KS3FBOW1ibGdmT3g4X0tta2kwM3Nia3d4Mnh1Y1V6M2FwR3k0Ny0zR250a2x4azVRZy1FRmp5Z2VEamdiOHE5bEVtTlUtc1NQMG5id3NLX0loa2xMWGhnQTJTTXBza19IWmpaMTc4a1NqZ0QtLTJoRFk?oc=5"
+          "name": "HBCNantes",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTjltYjhxeklidHRPSnprUTNYcUJNbng0YjQ2SmRYWFZXajdvUm9SM2JVeU1kSnBmMzZTbVJObF9kc1l1TnhBV012QkptUHROQzVKY3cyRHdoR21wOC1QMTVVbERKTE5taFRsWVdFYXRQNGlORlA3OGU3MW9tZktEbA?oc=5"
         }
       ],
       "confirmation": "Article du flux RSS",
       "confirmationType": "reported"
     },
     {
-      "id": "rss-38",
-      "date": "15 Nov 2026",
-      "dateSort": "2026-11-15",
-      "relevance": 3,
-      "theme": "Club/Polémique",
-      "title": "HBC NANTES 2 vs HBC SAUTRON - Fédération Française de Handball",
-      "summary": "HBC NANTES 2 vs HBC SAUTRON Fédération Française de Handball",
-      "sources": [
-        {
-          "name": "Fédération Française de Handball",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYnJZTkVNR09fbk1fQ0tvSGZrdHdkUkUxUVV2XzUtTjhhQTZtMUZCZzRlMFUtN21iT2pnZWd5amNtWWFHdThMN3l3QVJKcGUydXIwbV8xajI1X3JZOVdPVEgwbUpYaGF3MTZUaWJPUUlJSjhUeEFzT0xXcE9uTlJfVU1GZl9Vbk9JdExFVXNkbTRucTRnV09IVFZRNVREbTd0ZWs2UVVya25tZnhpLVlWSlNQTXNucWNuNEE?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-56",
-      "date": "15 Nov 2026",
-      "dateSort": "2026-11-15",
-      "relevance": 3,
-      "theme": "Club/Polémique",
-      "title": "HBC Nantes : La réserve en impeccable leader incontesté - Journal Nantes Sport",
-      "summary": "HBC Nantes : La réserve en impeccable leader incontesté Journal Nantes Sport",
-      "sources": [
-        {
-          "name": "Journal Nantes Sport",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTFRSVzZIaUxaeS00T1ROd0NzLXZSSTlvUlk0Y0IwS25pUzVOVlVEc0RKWUFKMzZ6cm1yR3c5TUYyOGJMT0p0YkJPMWxIcmh1aUVkR3dpVS1tYko4aEFzY3YyRmpwVlltZVhVcUlxUF9jTWxTdGp6TjBOcEtiNmFLLWFR?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-42",
-      "date": "14 Nov 2026",
-      "dateSort": "2026-11-14",
-      "relevance": 3,
-      "theme": "Club/Polémique",
-      "title": "Hbc Sautron 2 Vs Hbc Nantes 2 - U10 Mixte - 44 - Fédération Française de Handball",
-      "summary": "Hbc Sautron 2 Vs Hbc Nantes 2 - U10 Mixte - 44 Fédération Française de Handball",
-      "sources": [
-        {
-          "name": "Fédération Française de Handball",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOel8yMmdGVm40LVNPZURKOVdGUTlSTTNvaUdCd3dJT3hkYU90QzZ5MG1tYmJWWjc1c0NRa2R3MzVqOGFMOFpIVVJVcE84RV9acmFGai1aVXB6OTVOTzhSTzhGcXRJTXZJcHlVS0FkU2JnbFdpLWdCVDJwakZ5UlctajZaV0FGdmY1UFdzcTVJNW5FbFZRVnVtaFBJZklVR3lmM25laHpFcGJkZWIwd0NGRlE2dVFXX3hIZmpEYUs4Nlg?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-43",
-      "date": "14 Nov 2026",
-      "dateSort": "2026-11-14",
-      "relevance": 3,
-      "theme": "Club/Polémique",
-      "title": "Hbc Blinois 2 Vs Hbc Nantes 3 - U11 Mixte - 44 - Fédération Française de Handball",
-      "summary": "Hbc Blinois 2 Vs Hbc Nantes 3 - U11 Mixte - 44 Fédération Française de Handball",
-      "sources": [
-        {
-          "name": "Fédération Française de Handball",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb3lqRW9MM3V3R0JobXQ4N0RrQ2o1SWpITHNoeHp2NlVhTE1wNGl3R05GdVczc1c0aUxuVXdrdzlTbWEtU0hRaWFPUFhNLS10dVVJX1I5Z2hyWnlrUTNvNkFjS0VtRU5YaEFqZDZvX3BqTnJlLTBnLUZRelYxaDFyXzFoX2M4R18xTEN4U0hYd2xFYTBYSTVOdnNUNWtwSjNMNXNSUTl0V0pKdWd2d1cxRlk4OEdYcjFwOXE1Mld1ODk?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-46",
-      "date": "14 Nov 2026",
-      "dateSort": "2026-11-14",
-      "relevance": 3,
-      "theme": "Club/Polémique",
-      "title": "HBC NANTES 1 vs VIGNOBLE HANDBALL - Fédération Française de Handball",
-      "summary": "HBC NANTES 1 vs VIGNOBLE HANDBALL Fédération Française de Handball",
-      "sources": [
-        {
-          "name": "Fédération Française de Handball",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUm5qMXBnM2RBWU5oNERxdy1Ic3hIeTJaRHYweUxROTNab29hdjljOFJ5bjFra1JUSC12aF9HZVhMQ2NiZ19fQWtSU0MwTndLUUtZdFZUdlJMWFZIOUdZdTJHY0ZXblQ4MEplQVpyY2dpaFlvejN1MG1qLWxhbWphdXpDSldEZGVOT0ptem1IMzE1ZjJWNTNoWDhWQWJaNjZWT2ZaN0tzWUVMMFN3RDRGY3lrX2E2SWpFcGc?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-48",
-      "date": "14 Nov 2026",
-      "dateSort": "2026-11-14",
-      "relevance": 3,
-      "theme": "Club/Polémique",
-      "title": "LAETITIA NANTES HB 2 vs HBC NANTES 2 - Fédération Française de Handball",
-      "summary": "LAETITIA NANTES HB 2 vs HBC NANTES 2 Fédération Française de Handball",
-      "sources": [
-        {
-          "name": "Fédération Française de Handball",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd3g0ZWlpbDRCS1FrUVVYU2U1VU5qcXVnTDFFb2ZIYjhFdV93aTFOOTJ1aHBXTTlaTldmQkd0WW5QZ3VtaG12dUhSVE5JQXR2a1poaWZ0cHg2SUgxRS1wbVc0cllRN1ZPaUZHcTc5VWZ2RXhNSnNocDJVcEdRSVJxMkJVT3E2X2d0MkFBdktDZXhOalJDa1FJUXo0dUdYZmtoN3dFZHVEcnNpdVZkQ0NqaUZEQko4bkhNZVE?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-54",
-      "date": "14 Nov 2026",
-      "dateSort": "2026-11-14",
-      "relevance": 3,
-      "theme": "Club/Polémique",
-      "title": "HBC NANTES vs HIRONDELLE ST YO HB - Fédération Française de Handball",
-      "summary": "HBC NANTES vs HIRONDELLE ST YO HB Fédération Française de Handball",
-      "sources": [
-        {
-          "name": "Fédération Française de Handball",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcWlQVTdSQlI2WlJfM09iZUdaRV9pM2w3RjAxOHVnSElIZ1phVFdLTDVMUTRCSDlsbF9kYXhlWUEzdDI4YnlrUHhhVWYzNGtHV3NvY1ItS0pFYUdKN3dTZ0hpVFhqX3BsVXhOQmdvR3o5T3ZmNmNMMTAyMkZJbTVuNDNrRDh5cDNoMnNSSFBjTFc1QmtlSVQzeGlBT05GdFV3Um1NNzRTMWRabHRubVp0SnVteTZoeG1KM2c?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-12",
+      "id": "rss-6",
       "date": "13 Nov 2026",
       "dateSort": "2026-11-13",
       "relevance": 3,
@@ -514,160 +242,7 @@
       "confirmationType": "reported"
     },
     {
-      "id": "rss-47",
-      "date": "13 Nov 2026",
-      "dateSort": "2026-11-13",
-      "relevance": 3,
-      "theme": "Club/Polémique",
-      "title": "Hbc Nantes 4 Vs Handball Clisson - U11 Mixte - 44 - Fédération Française de Handball",
-      "summary": "Hbc Nantes 4 Vs Handball Clisson - U11 Mixte - 44 Fédération Française de Handball",
-      "sources": [
-        {
-          "name": "Fédération Française de Handball",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaVVkUWRkSlFhSG5qZUFPTFp1UlZRNlVTZEx2U0Z2YU9DeUxaUF9sLUQzdURoUU1xbnhGY19QMUdkZzkxbjhpMU41THM0c3ZvNWhoN1pUTTVJY2k4ak8tRTJRWjZaNkFOTFRfR0UzNHoxLWhDYWFZRGZKQ3EtajZlMms1b2swdWEyelRFbmgzVDNOYUhweTNtVTI4U192SUVTNmg3VEN1LWxNQ0dHUGJtNmNBY1hoVGdjTzNGQzV4UTQ?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-49",
-      "date": "14 Nov 2026",
-      "dateSort": "2026-11-13",
-      "relevance": 3,
-      "theme": "Club/Polémique",
-      "title": "Hbc Nantes 1 Vs Vignoble Handball 1 - U10 Mixte - 44 - Fédération Française de Handball",
-      "summary": "Hbc Nantes 1 Vs Vignoble Handball 1 - U10 Mixte - 44 Fédération Française de Handball",
-      "sources": [
-        {
-          "name": "Fédération Française de Handball",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVHNuOS1zblk2ZEd4TXFnSVR6YXVrQlF4VUprZ1JOYnVhamwtUk14MUZRdEV5cmlKMWp0bERyUlBNbFBfakRDYkZ5WDNSX3ltUUliaVpXRWU5cThwU0xtYmk5LVFqT2d1LU9UM0NFaXVoRVRTUHl5cDJTeE43ZkIwd1MtY0xqVDJDTkxRU09tNk93MUNTNWJyelgxY25fQlRMbzlnSWczUmdaNW9jSFZrSnJUYVhwa2tBQVRRTS1xd0Y?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-14",
-      "date": "12 Nov 2026",
-      "dateSort": "2026-11-12",
-      "relevance": 3,
-      "theme": "Club/Polémique",
-      "title": "Sélestat : Match d'ouverture N1 - HBCNantes",
-      "summary": "Sélestat : Match d'ouverture N1 HBCNantes",
-      "sources": [
-        {
-          "name": "HBCNantes",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1dFhrekZqa2dtTTMzWVFNdlU4STU1QkplNmxzZG5pR0RPaDBROTA5emxIRzJvQnVwb3Z0VnM4Y1Q3VnBUczBzTmNNTXpycm40bUN1aE5UQkFKVkc0dzFlckRxRERCU2I3SjZkblZET0VWOGt4aERwbTVhdFh0Zw?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-28",
-      "date": "11 Nov 2026",
-      "dateSort": "2026-11-11",
-      "relevance": 3,
-      "theme": "Club/Polémique",
-      "title": "Handball à Nantes : trois grands matchs du HBC Nantes à domicile jusqu’au 13 décembre - https://infos-media-nantes.fr/",
-      "summary": "Handball à Nantes : trois grands matchs du HBC Nantes à domicile jusqu’au 13 décembre https://infos-media-nantes.fr/",
-      "sources": [
-        {
-          "name": "https://infos-media-nantes.fr/",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdjIzNEUtT2Utd2ZDcTVMRlhGZDNrTFVwS2VUMEpyanpQVzRJOGtaZ0I1TVk5NXAzYXRvR2NFelUxd2FEcUtVOVRERHpsSlhGOTRWdWIzQXdvRGRDRnRZVmMzV3ZYbXJGY0ZCT0t4LU0tbFhxbXROLVZZTmsxQVFVMTcyWFkwX0ZiQzkzbi1rTVk1NUhGZlZhcHA1WFk5eU5Ld1ZkTUYzQQ?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-57",
-      "date": "08 Nov 2026",
-      "dateSort": "2026-11-08",
-      "relevance": 3,
-      "theme": "Club/Polémique",
-      "title": "ASSOCIATION HANDBALL VALLET 1 vs HBC NANTES 1 - Fédération Française de Handball",
-      "summary": "ASSOCIATION HANDBALL VALLET 1 vs HBC NANTES 1 Fédération Française de Handball",
-      "sources": [
-        {
-          "name": "Fédération Française de Handball",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNnBDa2pzNFE0QnlxaFJfYU5pVm13UlFmVXc2RU9ON1FpUWlXMFZPbndMcjZvalhDMUFTdldXNWVBT3ZhcUtZNUJZWFAyYTlTenRLSkhYZW9nT2VHWVpBS2VyM0NwU2k0WVlvTVVMZXpjVk1mYmdBaGIwMTBzRWxfQ0hCZUVzTFVoLXJ0bEZmdW5rS2tTUV9MSUVyREZTVXZMak5zSnZacUkyVEZqb3F2WHBZMVNkU29UM1E?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-60",
-      "date": "08 Nov 2026",
-      "dateSort": "2026-11-08",
-      "relevance": 3,
-      "theme": "Club/Polémique",
-      "title": "ANCENIS HANDBALL 1 vs HBC NANTES 2 - Fédération Française de Handball",
-      "summary": "ANCENIS HANDBALL 1 vs HBC NANTES 2 Fédération Française de Handball",
-      "sources": [
-        {
-          "name": "Fédération Française de Handball",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTGsxYXcyUFhZdEx4ZEp6V3o4Nk1ST1o5QUZrV3laMTM5bmFRcXRyWDh3WC00YnRmY2F3WUdLVXVSX3ZpaENfbHJZNG1LUmJHRGZVSmtubTZrVGJRbVZrYTRGS3RKWG9scE5OWE04QUlSTkNKbjRRaGEyMnFvcWhIN21QWjNFVmlveEN0dm5FTU81UDFqMVRLZmlYMmhYSTlITjhFbzZ5ZUpGcmVLWHlHZ19zeEhzbGYyWmc?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-63",
-      "date": "08 Nov 2026",
-      "dateSort": "2026-11-08",
-      "relevance": 3,
-      "theme": "Club/Polémique",
-      "title": "HBC NANTES vs ASSOCIATION HANDBALL VALLET - Fédération Française de Handball",
-      "summary": "HBC NANTES vs ASSOCIATION HANDBALL VALLET Fédération Française de Handball",
-      "sources": [
-        {
-          "name": "Fédération Française de Handball",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNmVITmdRWGN4VWkxdGxYZ09CVjVqWERsNFFxLW5meFBsQ3A5TUtrc05tZ0dhSGRYbkVtZUk1eTJ1N1FpOTkwSjI0bk9yVUUzTmxpaG5FMjdkaGRlMi1rZjdQaHc4WUhxS2tCSEI1QWJCd0RIbnJrRjROdWFyOHNBcGhFWk51eUlEdGJ3MjRjQWUwZjl3UlZFYzVfU0xCdkUyZ2h5UFlLWmlTSE5velgwSl95bXNjY3MwSHc?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-62",
-      "date": "07 Nov 2026",
-      "dateSort": "2026-11-07",
-      "relevance": 3,
-      "theme": "Club/Polémique",
-      "title": "Es Coueron 3 Vs Hbc Nantes 4 - U10 Mixte - 44 - Fédération Française de Handball",
-      "summary": "Es Coueron 3 Vs Hbc Nantes 4 - U10 Mixte - 44 Fédération Française de Handball",
-      "sources": [
-        {
-          "name": "Fédération Française de Handball",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZkxLZ1p0bkxtbmVZOFlnSENPU0ZiUnZUMW1tZWZIXzhxQzViNjNLR2Vjd0U5c3hvMl9PQmZXOVlRQ203cTlXVXFwWkhkZ2tJVDFWRnl1bk1mZHlQOVJnYWpjSHllYktrUkU3MWRIQXI2a2ptX2UtbUFQVzRFUk5mUzdscVdKZk9wOVBGSl9WeGd0cXBjVXk4THRUdjVjOFpUY1RYVkU5clVRVVdlcmFOVkpyeTdjZTBXSkZaSXlvRlg?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-67",
-      "date": "07 Nov 2026",
-      "dateSort": "2026-11-07",
-      "relevance": 3,
-      "theme": "Club/Polémique",
-      "title": "ASPTT NANTES U21 vs HBC NANTES - Fédération Française de Handball",
-      "summary": "ASPTT NANTES U21 vs HBC NANTES Fédération Française de Handball",
-      "sources": [
-        {
-          "name": "Fédération Française de Handball",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdkRoUFRmZlB2TTdxczZ0QkNVREVQaHA4NF9ZVDAwYmtOUUxYREplNHJBampDblo4cThWekZjWV9oRnVwdWJTQ0hRR01qRTN3NXRrNGxuWmxRRFV1aDlxVXVaZXdLSkpRSjM5eUpiMjdyRkNhRFctTE1GMWprZUhSUGtPaExwUVdGb3FpQjZuekdsQ0xDdlA5R2hSX1oyYmFaZ3hENk5BUThsRUYteGxZSkI1M1hxSE1YRHpMQ0sydFg5aFJvOURkVzNOSWZ5T2kyRFhMU0lWRW1rN1U?oc=5"
-        }
-      ],
-      "confirmation": "Article du flux RSS",
-      "confirmationType": "reported"
-    },
-    {
-      "id": "rss-83",
+      "id": "rss-71",
       "date": "01 Nov 2026",
       "dateSort": "2026-11-01",
       "relevance": 3,
@@ -682,6 +257,431 @@
       ],
       "confirmation": "Article du flux RSS",
       "confirmationType": "reported"
+    },
+    {
+      "id": "rss-14",
+      "date": "29 Oct 2026",
+      "dateSort": "2026-10-29",
+      "relevance": 3,
+      "theme": "Coupes",
+      "title": "Le HBC Nantes reversé en EHF European League - HBCNantes",
+      "summary": "Le HBC Nantes reversé en EHF European League HBCNantes",
+      "sources": [
+        {
+          "name": "HBCNantes",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZzcyRzFGd0xGV2VkZ1gwRHVGdkhLM29JT0R3NFpkRGlaWGJPc3cxeThFVlZPVHBqalpEcWJWdXRrcnJ5ZlRhZ2dmemlHdXd6SGlIYmpudnZ6eG95VnhHNVR3Wi1JSXQxZXBQSGJkRm5QQ1ZSa1g2ZU9LR3VjZFJwdUJ5Yjk?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-12",
+      "date": "17 Oct 2026",
+      "dateSort": "2026-10-17",
+      "relevance": 3,
+      "theme": "Club/Polémique",
+      "title": "Résumé Saran - HBC Nantes (31-34) - HBCNantes",
+      "summary": "Résumé Saran - HBC Nantes (31-34) HBCNantes",
+      "sources": [
+        {
+          "name": "HBCNantes",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yNzdQOU9QQy1NeWtHeDVreXVOQS1MOENPREVOMXpOYk44MGgyZHZncWNOeVhBTmUwVFpuR0ZuZ3k4T3VwRDFJQXVhZWJfMUV0VTd5RkhWdXpMa1Fra2JXWXhPNmotREdwMjZj?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-10",
+      "date": "13 Oct 2026",
+      "dateSort": "2026-10-13",
+      "relevance": 3,
+      "theme": "Club/Polémique",
+      "title": "Grégory Cojean : \"Ce match est capital\" - HBCNantes",
+      "summary": "Grégory Cojean : \"Ce match est capital\" HBCNantes",
+      "sources": [
+        {
+          "name": "HBCNantes",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jU0VDNlJYdFdvMEpncDNTTWxzemNjaHYzX2lrb3lUdUVlbEt3RWlNcnAyUVE2QW9UdXRVV1ZEMlk0b29laVpxNXRENkpZdEItUjRiUmxwOHY2Ni1mWUhtWGxpbnlyQWxVQnhraXJEVGxWOVgzbHVBaQ?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-11",
+      "date": "13 Oct 2026",
+      "dateSort": "2026-10-13",
+      "relevance": 3,
+      "theme": "Club/Polémique",
+      "title": "Infos pratiques : HBC Nantes - Melsungen - HBCNantes",
+      "summary": "Infos pratiques : HBC Nantes - Melsungen HBCNantes",
+      "sources": [
+        {
+          "name": "HBCNantes",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FWjdQN0MtcURBVkg3WXFtTWtmSWZZaHZRUXBET1hJY19PSWdRcFI1a1ItT05QMWcwbzg4bDlPclNOcVZmMHhPUDltVnNqR3hrclpGN3ljRnFFWEFjRjJkX0ZXdVJENDFOSGpLYUJZakt1S2FwaW96czd3?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-25",
+      "date": "09 Oct 2026",
+      "dateSort": "2026-10-09",
+      "relevance": 3,
+      "theme": "Club/Polémique",
+      "title": "Infos pratiques : HBC Nantes - Caen - HBCNantes",
+      "summary": "Infos pratiques : HBC Nantes - Caen HBCNantes",
+      "sources": [
+        {
+          "name": "HBCNantes",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XVkdxY3hpZklhV3pNc2VNczgzSUNjbndzUDl0c3h1TWFpcVFySWQ3UDM2dXVqSWVnb2Q0eEFmNHlPUVJOdkl1dHJFRzNfVXozVjJmOTNaam8zMG96SjJKN1FVcGl4MHMzY296TXdaU2lhZVE?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-17",
+      "date": "08 Oct 2026",
+      "dateSort": "2026-10-08",
+      "relevance": 3,
+      "theme": "Résultats",
+      "title": "Le HBC Nantes s'incline dans le money-time face à Melsungen (28-23) - HBCNantes",
+      "summary": "Le HBC Nantes s'incline dans le money-time face à Melsungen (28-23) HBCNantes",
+      "sources": [
+        {
+          "name": "HBCNantes",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMVhlRUtKWWR6cDdRSHU1SEFueWFqdjdrb1hnMHN6MXUzRWd6UXJOdE43ZlhhbldYWkFVSGJXVlUyY3YtZktEdEx3c0duVmN0UXNpbnNSQzBKekh0WEZDLUlGOGxlaWZ6WHlxUURGVno2eVNQWEljZFJoTllJbDZBZmd0Vk5qNTJHdGwxdFRyVnRqNnBiRXNoelJKb0ZRRWc?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-18",
+      "date": "03 Oct 2026",
+      "dateSort": "2026-10-03",
+      "relevance": 3,
+      "theme": "Club/Polémique",
+      "title": "Le HBC Nantes repart de l’avant à Dunkerque (24-31) ! - HBCNantes",
+      "summary": "Le HBC Nantes repart de l’avant à Dunkerque (24-31) ! HBCNantes",
+      "sources": [
+        {
+          "name": "HBCNantes",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRnE0M0s3YkRzMkFKSU9MUDNqS1pZcy1QNVZ2dnF6U2VaYTAzdlBIT2tONTYxNmVPb2FYNWhoOHBZbUlKdUpnd2ltNlJLQnJSRUFGTDEyR0VHcHFYcXYwSkVsS25ra1lpMndIWEYyU2pmbS1DWTVYa0dFX0oyang2MmdXSHJiTGdsUlE?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-19",
+      "date": "01 Oct 2026",
+      "dateSort": "2026-10-01",
+      "relevance": 3,
+      "theme": "Club/Polémique",
+      "title": "Mateja Dodić rejoint le HBC Nantes en tant que joker médical, jusqu'en 2027 - HBCNantes",
+      "summary": "Mateja Dodić rejoint le HBC Nantes en tant que joker médical, jusqu'en 2027 HBCNantes",
+      "sources": [
+        {
+          "name": "HBCNantes",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeHhaZ0xTYU9ydklPLVd0OUxPaVlCYm1VbGRjREw2QVJ1djl0UWphQnhRY3pVVVJNemdWdUxLZTA3X1RCMlpBY3FwMVJ1d2xYcFNhRUZqclBvRGNraUw5SE5OWGpJQ3RoWTJWUDNXUnYyYkhNRnhJdGNQbzVfY2hJU1llYlVEQ1FSRUg4eGxRTExrTV9EWWQxWk1Mc1VXWDhSVVVhR0c4RlYwYzA?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-69",
+      "date": "01 Oct 2026",
+      "dateSort": "2026-10-01",
+      "relevance": 3,
+      "theme": "Effectif",
+      "title": "STL | Le HBC Nantes tient son nouveau renfort - HandNews",
+      "summary": "STL | Le HBC Nantes tient son nouveau renfort HandNews",
+      "sources": [
+        {
+          "name": "HandNews",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtTUtMbXNFZXM3WEtvcE5PdERveWtyTWxSV1BUZ2tWS0tIZEVSYnFVeE5Qald5U2M5M3VDaUg5SC1yaF9Vbi1UdW9zYnNXbDdlTnY5bk9KTGxodlR5eVFFVFBKRnZscnlla1NvTXdlN3d4eV8zY3FVMw?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-21",
+      "date": "12 Sep 2026",
+      "dateSort": "2026-09-12",
+      "relevance": 3,
+      "theme": "Club/Polémique",
+      "title": "Nantes surclasse Aix à la maison (38-28) - HBCNantes",
+      "summary": "Nantes surclasse Aix à la maison (38-28) HBCNantes",
+      "sources": [
+        {
+          "name": "HBCNantes",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1sRHhpTU1PV05JNHJEWEtrRjNkbXVtc2VHZ1EwTmF5NW9weURKaXNnd2tkY3o4YnRXbXpxbkJZbnJsNkY4enlVYVpYWDhxVHVmdzViMWg0Mk1FLWlfaHl2Wm0wRDBuT0YwUGFEYVdMbU1ERUZLb2t0QlczQTE?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-13",
+      "date": "11 Sep 2026",
+      "dateSort": "2026-09-11",
+      "relevance": 3,
+      "theme": "Club/Polémique",
+      "title": "Infos pratiques : HBC Nantes - Aix - HBCNantes",
+      "summary": "Infos pratiques : HBC Nantes - Aix HBCNantes",
+      "sources": [
+        {
+          "name": "HBCNantes",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlTkozb0kxR0tuM1VjaVJxd1ItVjJJbl9QT3dscEpuYkp2dEdPN25qZ3U0WDE4Z0JteU5ORVNaNHR3dkhVcEFXV2cxU0tuYXU2WjA2bnZZandYWnhYSEJEcGZWTE5kTHowckVCaW1td3NQNXdm?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-29",
+      "date": "08 Sep 2026",
+      "dateSort": "2026-09-08",
+      "relevance": 3,
+      "theme": "Club/Polémique",
+      "title": "Infos pratiques : HBC Nantes - Plock - HBCNantes",
+      "summary": "Infos pratiques : HBC Nantes - Plock HBCNantes",
+      "sources": [
+        {
+          "name": "HBCNantes",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JbWg0UnctZzVWVjRyTU40Ni01TVVtOHZyeDVJWF9malBuQ3hHUDZLVk5aUjM5bFdRcEJLSG5iWHNrMlpqQUNETEZoQ2ozVTc0b1pPMkxqQ0FzLU44UF9NYzItcTAyN3l3ZW14ajhZSlFTcEkx?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-24",
+      "date": "05 Sep 2026",
+      "dateSort": "2026-09-05",
+      "relevance": 3,
+      "theme": "Club/Polémique",
+      "title": "Le HBC Nantes lance parfaitement sa saison (28-38) - HBCNantes",
+      "summary": "Le HBC Nantes lance parfaitement sa saison (28-38) HBCNantes",
+      "sources": [
+        {
+          "name": "HBCNantes",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOEF5Rlk2T2I0LW5wTmVrYm1RT3hNMTJfUkp6U2dzd2JMcy1FbHRvUmRnMlhIQUJESjFVUFBFTk1tSmRJSlpocFo1aThXbVIxWGV6WWVPeVp6aV9Dak9FZktmXzVibE1mQzVCR2tlbWNtYTU2TjMxVC1fcVE1UFRjNmRTRVBPLWZlWXc?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-64",
+      "date": "28 Aug 2026",
+      "dateSort": "2026-08-28",
+      "relevance": 3,
+      "theme": "Club/Polémique",
+      "title": "STL | Nicolas Tournat, nouveau capitaine du HBC Nantes - HandNews",
+      "summary": "STL | Nicolas Tournat, nouveau capitaine du HBC Nantes HandNews",
+      "sources": [
+        {
+          "name": "HandNews",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMzFVYXAtWGNBaEhMSkNJYllsUUNmRkswSFZNWVBOdXBBR1pkdjg3TGlTSTlYSE54RVc2OE85STkwWVBiLUFfeTA5SGNOUXVtcGQwSHJKaWp2elhqN2dCZ3F4aXctUEg4TXlUNmdIa3MxR1BoTDFnMXZacGc1RmszSUJiRQ?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-27",
+      "date": "25 Aug 2026",
+      "dateSort": "2026-08-25",
+      "relevance": 3,
+      "theme": "Club/Polémique",
+      "title": "Infos pratiques match amical : HBC Nantes - Caen - HBCNantes",
+      "summary": "Infos pratiques match amical : HBC Nantes - Caen HBCNantes",
+      "sources": [
+        {
+          "name": "HBCNantes",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcVlCVnJRVEN0YkRYV0FkNXVUZmtuTFh5b2l2OGFOQzl3RWJYSUNIbHBXSmRDbFZRU2pweUg3aXZVWjBuc085ZTZFRXVhU2FBUlBacF9SR1Q2dWs1T3YycEJYMEF0eGZ0NFh6bnRKVklRMXZUXzNKcHNfQ2xCZk81X21KVkQ5dDA?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-22",
+      "date": "24 Aug 2026",
+      "dateSort": "2026-08-24",
+      "relevance": 3,
+      "theme": "Club/Polémique",
+      "title": "Votre application HBC Nantes Billetterie est disponible ! - HBCNantes",
+      "summary": "Votre application HBC Nantes Billetterie est disponible ! HBCNantes",
+      "sources": [
+        {
+          "name": "HBCNantes",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdWZBcDBHZlBsOFE0Y3Mybzg0c0ZULXdhWVd0b3JoNzJGRHJUQXhaYThKTEYtMG40OGk4YkxFSHdUTlh6OHY4VTNNajJVS1cxeTNBM0xKN3p3bmllNW1rOFZSRXVrZzNGb0R6OGRvXzN0ZllMaE0wUV9BVC1VU1lLbkR1Zw?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-20",
+      "date": "31 Jul 2026",
+      "dateSort": "2026-07-31",
+      "relevance": 3,
+      "theme": "Club/Polémique",
+      "title": "Dates et heures des premiers matchs à la H Arena - HBCNantes",
+      "summary": "Dates et heures des premiers matchs à la H Arena HBCNantes",
+      "sources": [
+        {
+          "name": "HBCNantes",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU0NUTWZUenduOG9VemNkUkU0WVlfaUNMNFl4eDNsemZHREdpX0dQWEFiUmZfSTlsR2Rfbm83eVMydmcySGhhRi1PWDBQMzc2TUJYV3gybFUzMlpVZ2dwaUl5YXpGVWFsTVdnZkZqV3dNVDlQY2pXUjYyMXNYeDcwT0pvUFJtMmttTWc?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-23",
+      "date": "29 Jul 2026",
+      "dateSort": "2026-07-29",
+      "relevance": 3,
+      "theme": "Coupes",
+      "title": "Dates et heures des matchs de Ligue des Champions - HBCNantes",
+      "summary": "Dates et heures des matchs de Ligue des Champions HBCNantes",
+      "sources": [
+        {
+          "name": "HBCNantes",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVzJPQW10VVdkakRKSi1sWFlkWUcyWlVHNEc0aE9zQkZmWEhxWE1odDhwaEZpZWFRQmdXX2w3YWtJNVpwZm5iTWdYLUcwR0NJQWR5LWhLemc1UjV4UEhXQXdQRTJ0eWZGNHpBNjl5LUtFUkNyX2ozSUxJd0k3aFp4dUNZc3ZpVHpic2FXbTFn?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-26",
+      "date": "09 Jul 2026",
+      "dateSort": "2026-07-09",
+      "relevance": 3,
+      "theme": "Club/Polémique",
+      "title": "Match amical 26/08 : HBC Nantes - Caen à la H Arena - HBCNantes",
+      "summary": "Match amical 26/08 : HBC Nantes - Caen à la H Arena HBCNantes",
+      "sources": [
+        {
+          "name": "HBCNantes",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc1dpV1NuaFdVY0EtZHd4OXMzZFVONGR6UDMyM0xBa2tRWjJmN3ZGU1BqOTFLd2dTSjlIMzZCZnBPZjJlSDk3dTdZNVVuSWg3NU1XbDBKd1d2Z2VkbFNaY19XTVllR25oVHh2R3RqZUUwbjlPWXRzbkkydFJkc09mWW51dlV1WkY2?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-30",
+      "date": "09 Jul 2026",
+      "dateSort": "2026-07-09",
+      "relevance": 3,
+      "theme": "Calendrier",
+      "title": "Le calendrier de la Daikin StarLigue 26-27 est connu ! - HBCNantes",
+      "summary": "Le calendrier de la Daikin StarLigue 26-27 est connu ! HBCNantes",
+      "sources": [
+        {
+          "name": "HBCNantes",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU2l1WEVubG11d21yMEpoWnlCUlVmR0k2WENmaG1vSzRkNlFWWUJCWHlZRnJPdUxNOC1fd05mZUlxdnBiVWRCR2o3X2NyQ09rZFJoUGNrbnpGeWxFclZ0Z0d6WTAyMUtyTGVRZkFJTWVpV0JfUVVydHhpeE9Ba2FfbWhQVlVRUHpjeUdPTGZSWQ?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-63",
+      "date": "04 Jul 2026",
+      "dateSort": "2026-07-04",
+      "relevance": 3,
+      "theme": "Club/Polémique",
+      "title": "LMS | Le HBC Nantes construit un projet commun avec le Nantes Loire Féminin - HandNews",
+      "summary": "LMS | Le HBC Nantes construit un projet commun avec le Nantes Loire Féminin HandNews",
+      "sources": [
+        {
+          "name": "HandNews",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVHowalphN24xckh0R0xkd2tQSHpGZlV1X081YUFNYkVGOERoSWZpbXZQWVlFeTZpTlBMU2lhLTVIT2t1MGtLUGpCMUV4TGtGM3EzWjMtQjRVU1V2M096a05LMTRpYXhaWTByQldfR0hVOUp0M2J3Y1cxRzVtVG9WbzVfTkNOQTVkME5BLWpuWmFxc0FSSF81OFJjdEFGZE96?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-32",
+      "date": "01 Jul 2026",
+      "dateSort": "2026-07-01",
+      "relevance": 3,
+      "theme": "Club/Polémique",
+      "title": "Nouvelle étape dans le projet associatif du HBC Nantes - HBCNantes",
+      "summary": "Nouvelle étape dans le projet associatif du HBC Nantes HBCNantes",
+      "sources": [
+        {
+          "name": "HBCNantes",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQzFJam1rUFRvZnVyX191Mjk4VlVtWnBCUVpCRlJOQXZXWGRpWFdaUmk1Vmo5Zy15cnJ1WlNubmZKUW1pRXpGcUtXM213TTl6QUdqUmh6MXJibFdhT1NvT1ZTV2ZfcmdPcVdfdnhCNmVSMHpxM2tBd3lpRmdLcGJucXdmV1BaQjNTNmFrUG1CY2JNQQ?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-34",
+      "date": "26 Jun 2026",
+      "dateSort": "2026-06-26",
+      "relevance": 3,
+      "theme": "Coupes",
+      "title": "Le HBC Nantes connaît ses adversaires en Ligue des Champions - HBCNantes",
+      "summary": "Le HBC Nantes connaît ses adversaires en Ligue des Champions HBCNantes",
+      "sources": [
+        {
+          "name": "HBCNantes",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRGdFOVFaVTduLXByRUVKS0pOaGVVMERWX1RGRU5uZ0RFUGVvYzhOVUNwdkdqOHE5Q1FuNGQyYUNOZVFIODFSeDI4MEFwY3pab3hJemN0OGFHajZZalo4MDJCVUExcnNvYXdEdXdCQjgxU2duWFQ1dmh4Q3lEV09xU1dERzF1VGE0d3FGMVdxbDl2TWJjN2tVLVZPcFo?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-33",
+      "date": "22 Jun 2026",
+      "dateSort": "2026-06-22",
+      "relevance": 3,
+      "theme": "Coupes",
+      "title": "Le HBC Nantes confirmé en Ligue des Champions 26-27 - HBCNantes",
+      "summary": "Le HBC Nantes confirmé en Ligue des Champions 26-27 HBCNantes",
+      "sources": [
+        {
+          "name": "HBCNantes",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ3hwNFp6bHFXR2hBMUlzMTZUbWlpb3lHNWYwREFFWk1IbWh1THhDUVJpT1ZDTTVYYlZqVFFTUjhaM0xPc2twWjJRVHFlSHFoSERqTGFkSG0wejJNcC1FZFF5YUdoRlRMOGFXc09lc3ljeXdNaFV5c24xRWZnNmN1Uy1RcERhLXM0MXdMLWV3?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
+    },
+    {
+      "id": "rss-44",
+      "date": "21 May 2026",
+      "dateSort": "2026-05-21",
+      "relevance": 3,
+      "theme": "Club/Polémique",
+      "title": "Le HBC Nantes défie le PSG Handball dans la course au titre - Nantes, ville et métropole",
+      "summary": "Le HBC Nantes défie le PSG Handball dans la course au titre Nantes, ville et métropole",
+      "sources": [
+        {
+          "name": "Nantes, ville et métropole",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjFMaDdJZUZESG9qbEo5Y1UxZ1NhT04yVXpvYkZ6NWJiWUFoeXllYXFoRUJzSTN6dzh3Y19uMTNoVjh6Mmc0dVo5YkJReFQ3eU16eV94U2dnWWRhMjRQRkhrZGVkdDgwb1J4VHNjakh6WUhaM1VFVVVZWGIwdmRnWFczTlptbUZfNVZwVVl5MzUwS1RjSng5U21GZzh3cEE?oc=5"
+        }
+      ],
+      "confirmation": "Article du flux RSS",
+      "confirmationType": "reported"
     }
   ],
   "topics": [
@@ -689,65 +689,77 @@
       "name": "Résultats",
       "items": [
         "Résumé vidéo - StarLigue : Le HBC Nantes recolle au PSG après sa large victoire à Nîmes - beIN SPORTS",
-        "Tous Titres - Handball. « C’est une belle victoire » : le HBC Nantes a fait respecter son statut sur le parquet de Nîmes - maville.com",
+        "Starligue. ﻿« C’est plutôt cohérent » : Romain Lagarde satisfait après la victoire du HBC Nantes sur le parquet de Nîmes - Ouest-France",
         "Starligue. « C’est plutôt cohérent » : Romain Lagarde satisfait après la victoire du HBC Nantes sur le parquet de Nîmes - maville.com",
-        "STL (J9) | 83 buts, Noam Léopold en feu, le HBC Nantes étrille Cesson-Rennes - HandNews"
+        "STL (J9) | 83 buts, Noam Léopold en feu, le HBC Nantes étrille Cesson-Rennes - HandNews",
+        "Le HBC Nantes s'incline dans le money-time face à Melsungen (28-23) - HBCNantes"
       ]
     },
     {
       "name": "Coupes",
       "items": [
-        "HBC Nantes : Dans le rétro : Le H et l’EHF Cup, destinations finales - Journal Nantes Sport"
+        "Le HBC Nantes reversé en EHF European League - HBCNantes",
+        "Dates et heures des matchs de Ligue des Champions - HBCNantes",
+        "Le HBC Nantes connaît ses adversaires en Ligue des Champions - HBCNantes",
+        "Le HBC Nantes confirmé en Ligue des Champions 26-27 - HBCNantes"
+      ]
+    },
+    {
+      "name": "Calendrier",
+      "items": [
+        "Participez au Calendrier de l'Avent du \"H\" et remportez des cadeaux ! - HBCNantes",
+        "Le calendrier de la Daikin StarLigue 26-27 est connu ! - HBCNantes"
       ]
     },
     {
       "name": "Effectif",
       "items": [
-        "Handball. Grégory Cojean (entraîneur du HBC Nantes) : « Nîmes est une équipe bien construite » - Ouest-France"
+        "Handball. Grégory Cojean (entraîneur du HBC Nantes) : « Nîmes est une équipe bien construite » - Ouest-France",
+        "STL | Le HBC Nantes tient son nouveau renfort - HandNews"
       ]
     },
     {
       "name": "Club/Polémique",
       "items": [
-        "Handball : le HBC Nantes gagne 35–30 à Nîmes après avoir creusé l’écart au retour des vestiaires - infos-media-nantes.fr",
+        "Handball. Le HBC Nantes connaît ses potentiels adversaires en Coupe d’Europe, il sera fixé dimanche sur son sort - Ouest-France",
+        "Jordy Patureau – Gagnant de 2 places pour le match de handball du HLHB face au HBC Nantes ! - Jaimeradio",
+        "Un maillot en hommage à nos bénévoles pour la Saga XXL 2026 - HBCNantes",
+        "Ouverture Billetterie : Play-Offs d'European League - HBCNantes",
         "Handball. Le HBC Nantes était comme chez lui à Nîmes - maville.com",
-        "À Nantes, le fonds du HBC cherche des projets solidaires pour 2027 - infos-media-nantes.fr",
-        "Résumé Nîmes - HBC Nantes (30-35) - HBCNantes",
-        "Le \"H\" maitrise son sujet à Nîmes (30-35) - HBCNantes",
-        "Loire Atlantique - Handball. Le HBC Nantes se déplace à Nîmes pour un sommet : Noam Leopold contre Guéric Vincent, un duel à tir d’aile - maville.com"
+        "Handball. Le HBC Nantes se déplace à Nîmes pour un sommet : Noam Leopold contre Guéric Vincent, un duel à tir d’aile - Ouest-France"
       ]
     }
   ],
   "tweets": [
     {
-      "theme": "Résultats",
-      "text": "Résumé vidéo - StarLigue : Le HBC Nantes recolle au PSG après sa large victoire à Nîmes - beIN SPORTS. À lire dans la source avant tout partage. 🤾",
-      "source": "beIN SPORTS",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSmNiSlZKbWRhYThsX0xFWU5jbzhHeHYxeGhMQ3RzRDdhM0VHbjV3eTIyVjFOUzFQRldGRHVDaGFma3VrbUlRNm84d1JCbVhybnBBX3Y3STc1bG9DWlFSTTROTFpIS1JtUzBLOFhLd1A3TTdpV214Y0thdEtXOG8zWTNGVUVsY1UzZ1E1eDhkYTZmSmttRGZ4VUVhT1k0LUlzajNZejZSTDhpUU51eW0tb0N0cGNMbFpaUmhVbzhpY1NHak9wUnZac0J1cC12VGhEMGpCbmJ5a3JlOVFPenZ3eFNYSlZ3STZaSjVLd05laXlRXzM0SWNmbk81Tk8?oc=5",
-      "risk": "À vérifier",
-      "riskType": "medium"
-    },
-    {
-      "theme": "Résultats",
-      "text": "Tous Titres - Handball. « C’est une belle victoire » : le HBC Nantes a fait respecter son statut sur le parquet de Nîmes - maville.com. À lire dans la source avant tout partage. 🤾",
-      "source": "maville.com",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQMGtSSnBvRHhYZk8xZ3J5RExTTEJWRjQ0Unp2Q0ZsWm82Vmp2WTZ0N2wtRDJCbXV0SS1GSkdoT184Um9kVlQ3MHlqNFk0QXNjNDNWVU55Q0E3Y0RjUlFKZkV1ZXllREs5eGxETEpaWHNNNUU3WWpuNkRRLW53NGg0TGxDWXpjSlFFTkdnVFlLVWVkaG54cEpuTkZCUE5BR040aUtfOFJhU0hXZXZFdFJ6X0hrOG1yRXRzYl9Lc2wzR20wLVN0aEF0WWlPeU5JeFc0WFZQMkgxaXhFcEUwRmE1NEtJUmNPS19iSHBYZkRqa19EQjZYRTVCMGRDMTROSGs?oc=5",
-      "risk": "À vérifier",
-      "riskType": "medium"
-    },
-    {
-      "theme": "Résultats",
-      "text": "Starligue. « C’est plutôt cohérent » : Romain Lagarde satisfait après la victoire du HBC Nantes sur le parquet de Nîmes - maville.com. À lire dans la source avant tout partage. 🤾",
-      "source": "maville.com",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQblo0S0llaWFwR0xsc1RRaXJEX2cyVU1IWU9ZQTE1RlVfbmZkM2xSTk9waHBjNnk5bVg1a3pYdTdpaGl5dkZYaGZRRElmeHg2TkNZSjN0bEY2QTRmWUJFY3BfdnM2Y1hfdzJxSHNsbnpBTGFLdzgzRmVNMndnWXZEU0Zxc21qbWdkSE5mcTlBcjBLMWtyTE5BSTU0bFdrZ1BWTzI4T3pleWl4RGgxYXc5Um0teVFLY1h1bHRld3h4ejRMTi1KYTNxbWhscWVLeXdQSWFMQVE0LW9YTEhPUHpqbmdvcVNWdXFwNk84OXg4cUdKN3RXN2hEM0FIZ3FHU21va3c?oc=5",
-      "risk": "À vérifier",
-      "riskType": "medium"
+      "theme": "Club/Polémique",
+      "text": "Handball. Le HBC Nantes connaît ses potentiels adversaires en Coupe d’Europe, il sera fixé dimanche sur son sort - Ouest-France. À lire dans la source avant tout partage. 🤾",
+      "source": "Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPNXc5Mm5MZy1PX09FdzlDa2RWMXFQell4ejRQdkcyZF9udnBDdF9jeWxMQXZUMzd2TFJiUE9tR1F0dDF6bWNhZWp5RnhCd0tFSHVveHpGNm9tOUxkY1pvUEg2eEhKWWFfaGRpY3QyRFV2VExENEZvakJ6ODRkRXFYV0hBSkQ4S3FwOVh2VUxhWVdIQ3dnQUZ1VzdpemJtSVo3eWRpeUhybzZSd1pKZ3lNSERYV09tRkhKSUN1LUxlMUFxVG9hcDRUNGlxbFdSQUpZSWRBaE5UNklqU0diVU9NWFpPLUpnQzBlRUZOM3RnTGZnVnhxaEwwR2VneTJ5bGNUWlNLdnlhbDd4Ml9MNkhrNmJHa3M5aDNmMFppdWh2enNNMzdyY200?oc=5",
+      "risk": "Élevé",
+      "riskType": "high"
     },
     {
       "theme": "Club/Polémique",
-      "text": "Handball : le HBC Nantes gagne 35–30 à Nîmes après avoir creusé l’écart au retour des vestiaires - infos-media-nantes.fr. À lire dans la source avant tout partage. 🤾",
-      "source": "infos-media-nantes.fr",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQazhSM29lM1NXVG5neEVVSmlIV000bXdMMldxNi1ieHgwZl9kbFpxbXV4MEl1T24zWXF0aDdIblRnSlI4Z0pWNUNuakFadGpBdjROY09IQnZwbWllTklUVmZ1RVYyTU5uTWVhcTJ4R0hqTFRrM09SVnNxS0NJWVBqM0tJbko2SUZEWlBBNnd3?oc=5",
+      "text": "Jordy Patureau – Gagnant de 2 places pour le match de handball du HLHB face au HBC Nantes ! - Jaimeradio. À lire dans la source avant tout partage. 🤾",
+      "source": "Jaimeradio",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUG9BYmpCODR4UkZCVm4wMGplbjhmQzQwVFRHN1lLNi04ak05akd6THVibmlJdFJKWW5tLUwyOE9rNHl4Y0hEU1pEWkk4d0d2d0RpTlV6ckJYYlhQbGU2b21OVUhzeGJEWUR5NExDd09EcnpmNVY4S1VLZm05VDVZenliYl8xTW9HZnh3RDdxSFlCeWs?oc=5",
+      "risk": "Élevé",
+      "riskType": "high"
+    },
+    {
+      "theme": "Club/Polémique",
+      "text": "Un maillot en hommage à nos bénévoles pour la Saga XXL 2026 - HBCNantes. À lire dans la source avant tout partage. 🤾",
+      "source": "HBCNantes",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQk90N1hkUWxtZ3VvamJMdTZWSm4tWEZSa1hteVNULWNWVlhSSE1MWS1PQ2JRd202MjdEM3JoQUExNzRCQnBkdG82YUE5aEpOdUEzUTlHdDBUX2E3blhiYmFrV2xsZlp4SVRaN0gxWE05SkUxRlk3eWZXSTNOZkR2RXFDUDNkcDgxRGM0YXBiNGtlSzhZTVBXRg?oc=5",
+      "risk": "Élevé",
+      "riskType": "high"
+    },
+    {
+      "theme": "Club/Polémique",
+      "text": "Ouverture Billetterie : Play-Offs d'European League - HBCNantes. À lire dans la source avant tout partage. 🤾",
+      "source": "HBCNantes",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnFPWndKNGJpck9IT051VXJ6aFVpQmpyQjRjZF92c0R4RDlDNzk3bDN3ZEgzakE1bjdLdWVEdUQtTUxIRGdHdmJuU1duSExWREtuejhJeWlYU3gwR3NwNGxEemVWMWMyZjUzdFF2SVFERWhYeXdZcWg5am9kZnc3UFlDOVNRMWc?oc=5",
       "risk": "Élevé",
       "riskType": "high"
     },
@@ -755,15 +767,15 @@
       "theme": "Club/Polémique",
       "text": "Handball. Le HBC Nantes était comme chez lui à Nîmes - maville.com. À lire dans la source avant tout partage. 🤾",
       "source": "maville.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN2NiZUhCZHZSWWhJLVVHTVFaWkZLcG8yWjZReHhUcUZXdW5WNC05V2lrb29heWtIYUtIc0V1WXl6REZrU1BzNGVGMUJwQ2VLTUF4Y05XM1Q2UEUxYWppSlFFSmJMSTFmTVB0QXlqeEFzUVlIdlAxQzBrb05RQ2FlanZzYWdIQ2I2blVodjhSMkNLMFdWQ2lWSkR2M3MzU3J6eWVKOHNGZzduWFNJYXdZbnkwcw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRG1TdGtxREM3ZWQ0VHBBSk9seTNsb1JSaVV3NDRJbEVVX2JTUThGTmlDUEFGTmR2M29NSWlVSHNvV3AtM1h4a3UtQ1FPeTdjRTd6eUpHR0dqTmZ0blN2OG9xa28wRkRIQk1tcXpBSlRGYlJGYmZ3ODBNZWxXNjY3WHVTQmRRX2hiMEhTMU51X3ZVMVRtT251dnpkLUFWcGJoWWx3UWktWTc5OW5HTnNBRw?oc=5",
       "risk": "Élevé",
       "riskType": "high"
     },
     {
       "theme": "Club/Polémique",
-      "text": "À Nantes, le fonds du HBC cherche des projets solidaires pour 2027 - infos-media-nantes.fr. À lire dans la source avant tout partage. 🤾",
-      "source": "infos-media-nantes.fr",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQXzlzcXZYNS1mWEhkQ0dpMkxhb0doaFNIODNBZ0dJd0VHTUNLZ0dPdDNacUt1djBDa0pxaFVvWG1wNHFhTWtCMGExQ0hQZWlSWGtjLUY3b2Y1QU1yOEg5d194LTdFcmpHUGdqNko0MkJ1WDhMcjR0TTkyYkNLcGVuSmR3OA?oc=5",
+      "text": "Handball. Le HBC Nantes se déplace à Nîmes pour un sommet : Noam Leopold contre Guéric Vincent, un duel à tir d’aile - Ouest-France. À lire dans la source avant tout partage. 🤾",
+      "source": "Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPUEphdHhmV3dfSUpFUHpGQVdvVEE2blRMUzVDUkxKcGdRRFVldGhWVUtLelZXMUZucUpjSlF5cmpQbldiWE1EaEo2alJaV3lIeVpITDRaWTBPZ3pIRHVsanJibG9FM05YLWZIYkNtNGstM05ndUFtWU5GSWdvYnZjRDBGZnZJM0MxMDhBLXZWUkloaGpmVmNuaUpWcjJlaTEyQWZyYUluV2RqcEQ2aEM4NXZBS3d3eE1hNXpqS1JfcDFhSnVRZWgxWWdGSi1rSE0xSS1mNk9ZbXpwMEdsQXFNZXBocEtHUENUeHhLbW9MWWk4SUFraTJFZU5ldjBSNnNEaUIyY3dXSlc3SHhBSG9qU3ZuUlEzYVZ5eVE5dkt4LXl3S2FZR1h2YzBB?oc=5",
       "risk": "Élevé",
       "riskType": "high"
     }
